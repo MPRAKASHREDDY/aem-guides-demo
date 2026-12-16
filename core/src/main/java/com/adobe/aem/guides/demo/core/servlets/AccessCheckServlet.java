@@ -89,7 +89,4 @@ public class AccessCheckServlet extends SlingSafeMethodsServlet {
                     "Error checking group membership");
         }
     }
-
-
-    
 }
